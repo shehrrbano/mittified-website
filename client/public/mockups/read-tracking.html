@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Read Progress Mockup</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background: #0a0a0a; color: #fff; padding: 40px; }
+        .article-card { background: #1a1a1a; border-radius: 12px; overflow: hidden; max-width: 400px; margin-bottom: 40px; border: 1px solid #333; position: relative; }
+        .article-img { width: 100%; height: 200px; background: #2a2a2a; background-size: cover; }
+        .article-content { padding: 20px; }
+        .tag { display: inline-block; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: bold; margin-bottom: 12px; background: #ff3e3e; }
+        .title { font-size: 24px; font-weight: 800; line-height: 1.2; margin-bottom: 12px; }
+        .meta { font-size: 14px; color: #888; }
+        
+        /* The Progress Indicator */
+        .read-status { position: absolute; top: 12px; right: 12px; background: rgba(0,0,0,0.8); padding: 4px 10px; border-radius: 4px; font-size: 12px; display: flex; align-items: center; gap: 6px; border: 1px solid #444; }
+        .check { color: #4ade80; font-weight: bold; }
+        .progress-bar { position: absolute; bottom: 0; left: 0; height: 4px; background: #4ade80; transition: width 0.3s; }
+        
+        .mockup-header { margin-bottom: 40px; border-bottom: 1px solid #333; padding-bottom: 20px; }
+        .mockup-header h1 { font-size: 32px; margin: 0; }
+        .mockup-header p { color: #888; margin: 10px 0 0 0; }
+    </style>
+</head>
+<body>
+    <div class='mockup-header'>
+        <h1>Feature Concept: Smart Read Tracking</h1>
+        <p>Visualizing how the 'Read' status and progress could appear on the article cards.</p>
+    </div>
+
+    <div style='display: flex; gap: 40px; flex-wrap: wrap;'>
+        <div class='article-card'>
+            <div class='article-img' style='background-image: url("https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=400&q=80");'></div>
+            <div class='read-status'><span class='check'>✓</span> READ</div>
+            <div class='article-content'>
+                <div class='tag'>TECH</div>
+                <div class='title'>The Future of AI is Local</div>
+                <div class='meta'>5 min read • 450 Views</div>
+            </div>
+            <div class='progress-bar' style='width: 100%;'></div>
+        </div>
+
+        <div class='article-card'>
+            <div class='article-img' style='background-image: url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=400&q=80");'></div>
+            <div class='read-status'>65% READ</div>
+            <div class='article-content'>
+                <div class='tag'>SCIENCE</div>
+                <div class='title'>Deep Sea Mysteries Unveiled</div>
+                <div class='meta'>8 min read • 1.2k Views</div>
+            </div>
+            <div class='progress-bar' style='width: 65%; background: #fbbf24;'></div>
+        </div>
+        
+        <div class='article-card'>
+            <div class='article-img' style='background-image: url("https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=400&q=80");'></div>
+            <div class='article-content'>
+                <div class='tag'>GEAR</div>
+                <div class='title'>Top 10 Cameras for 2026</div>
+                <div class='meta'>4 min read • 890 Views</div>
+            </div>
+            <div class='progress-bar' style='width: 0%;'></div>
+        </div>
+    </div>
+</body>
+</html>
